@@ -1,0 +1,10 @@
+numpy
+opencv-python
+pillow
+PyWavelets
+scikit-learn
+matplotlib
+pandas
+tqdm
+streamlit
+imagehash

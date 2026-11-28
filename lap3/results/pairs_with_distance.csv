@@ -1,0 +1,475 @@
+img1,img2,label,transform,category1,category2,hamming,hamming_norm,score
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,0,diff_food_sports_balls,food,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,0,diff_household_objects_landscape,household_objects,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,1,same_sports_balls,sports_balls,sports_balls,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (37).jfif,D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,0,diff_food_landscape,food,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (4).jfif,D:\computerevisionincholl\lap3\data\images\images (6).jfif,1,same_sports_balls,sports_balls,sports_balls,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,1,same_sports_balls,sports_balls,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\images (2).jfif,0,diff_animals_sports_balls,animals,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (23).jfif,0,diff_sports_balls_household_objects,sports_balls,household_objects,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (19).jfif,1,same_animals,animals,animals,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (6).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (12).jfif,1,same_animals,animals,animals,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (16).jfif,1,same_animals,animals,animals,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (30).jfif,0,diff_animals_food,animals,food,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (33).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,1,same_food,food,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,0,diff_sports_balls_food,sports_balls,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_animals_landscape,animals,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (15).jfif,1,same_animals,animals,animals,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (13).jfif,1,same_animals,animals,animals,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,0,diff_animals_sports_balls,animals,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (4).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_sports_balls_landscape,sports_balls,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,0,diff_animals_landscape,animals,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (2).jfif,1,same_sports_balls,sports_balls,sports_balls,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,0,diff_sports_balls_landscape,sports_balls,landscape,48,0.75,0.25
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\images (28).jfif,1,same_sports_balls,sports_balls,sports_balls,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (14).jfif,1,same_animals,animals,animals,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,1,same_sports_balls,sports_balls,sports_balls,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,0,diff_animals_household_objects,animals,household_objects,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,1,same_landscape,landscape,landscape,12,0.1875,0.8125
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,0,diff_household_objects_food,household_objects,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (37).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,0,diff_food_landscape,food,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (34).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,0,diff_food_landscape,food,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (35).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,1,same_food,food,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (29).jfif,1,same_household_objects,household_objects,household_objects,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (14).jfif,1,same_animals,animals,animals,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,1,same_household_objects,household_objects,household_objects,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,1,same_sports_balls,sports_balls,sports_balls,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (32).jfif,0,diff_household_objects_food,household_objects,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,1,same_food,food,food,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (17).jfif,1,same_animals,animals,animals,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\images (33).jfif,1,same_food,food,food,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,0,diff_sports_balls_landscape,sports_balls,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,0,diff_household_objects_food,household_objects,food,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\images (3).jfif,0,diff_animals_sports_balls,animals,sports_balls,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,0,diff_animals_food,animals,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,0,diff_animals_landscape,animals,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,0,diff_animals_food,animals,food,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,0,diff_animals_sports_balls,animals,sports_balls,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,0,diff_animals_food,animals,food,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (18).jfif,1,same_animals,animals,animals,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (7).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_sports_balls_landscape,sports_balls,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (23).jfif,1,same_household_objects,household_objects,household_objects,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (17).jfif,1,same_animals,animals,animals,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (15).jfif,1,same_animals,animals,animals,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,0,diff_sports_balls_landscape,sports_balls,landscape,12,0.1875,0.8125
+D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,1,same_landscape,landscape,landscape,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,0,diff_landscape_sports_balls,landscape,sports_balls,16,0.25,0.75
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,0,diff_animals_landscape,animals,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (9).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,1,same_sports_balls,sports_balls,sports_balls,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,0,diff_household_objects_food,household_objects,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (34).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,1,same_food,food,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,1,same_landscape,landscape,landscape,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,0,diff_animals_household_objects,animals,household_objects,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (36).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,0,diff_food_landscape,food,landscape,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (33).jfif,0,diff_household_objects_food,household_objects,food,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,1,same_food,food,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (33).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,1,same_food,food,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_household_objects_landscape,household_objects,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (29).jfif,1,same_household_objects,household_objects,household_objects,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (29).jfif,D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,0,diff_household_objects_landscape,household_objects,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,1,same_household_objects,household_objects,household_objects,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (6).jfif,0,diff_animals_sports_balls,animals,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,0,diff_animals_food,animals,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\images (6).jfif,1,same_sports_balls,sports_balls,sports_balls,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (25).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_household_objects_landscape,household_objects,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images (34).jfif,0,diff_sports_balls_food,sports_balls,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,1,same_sports_balls,sports_balls,sports_balls,16,0.25,0.75
+D:\computerevisionincholl\lap3\data\images\images (35).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,0,diff_food_sports_balls,food,sports_balls,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,0,diff_animals_household_objects,animals,household_objects,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (7).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,1,same_sports_balls,sports_balls,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (15).jfif,0,diff_sports_balls_animals,sports_balls,animals,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,0,diff_household_objects_landscape,household_objects,landscape,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (22).jfif,0,diff_animals_household_objects,animals,household_objects,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (15).jfif,D:\computerevisionincholl\lap3\data\images\images (16).jfif,1,same_animals,animals,animals,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (32).jfif,1,same_food,food,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (27).jfif,D:\computerevisionincholl\lap3\data\images\images (32).jfif,0,diff_household_objects_food,household_objects,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,1,same_sports_balls,sports_balls,sports_balls,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,1,same_landscape,landscape,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (39).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_food_landscape,food,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,1,same_household_objects,household_objects,household_objects,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (4).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,1,same_sports_balls,sports_balls,sports_balls,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,1,same_landscape,landscape,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (33).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,1,same_food,food,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,0,diff_sports_balls_landscape,sports_balls,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,1,same_landscape,landscape,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,0,diff_animals_household_objects,animals,household_objects,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,1,same_food,food,food,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (33).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_food_landscape,food,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,1,same_sports_balls,sports_balls,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,0,diff_animals_food,animals,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (5).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,1,same_sports_balls,sports_balls,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (23).jfif,1,same_household_objects,household_objects,household_objects,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\images (34).jfif,0,diff_household_objects_food,household_objects,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_household_objects_landscape,household_objects,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (35).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_food_landscape,food,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (7).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,1,same_sports_balls,sports_balls,sports_balls,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (27).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_household_objects_landscape,household_objects,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (39).jfif,D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,0,diff_food_landscape,food,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (32).jfif,0,diff_animals_food,animals,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\images (6).jfif,1,same_sports_balls,sports_balls,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,1,same_sports_balls,sports_balls,sports_balls,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (11).jfif,1,same_animals,animals,animals,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,1,same_food,food,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (16).jfif,1,same_animals,animals,animals,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,1,same_sports_balls,sports_balls,sports_balls,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (14).jfif,1,same_animals,animals,animals,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (32).jfif,0,diff_sports_balls_food,sports_balls,food,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (25).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_animals_landscape,animals,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (26).jfif,D:\computerevisionincholl\lap3\data\images\images (32).jfif,0,diff_household_objects_food,household_objects,food,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,0,diff_animals_landscape,animals,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (18).jfif,1,same_animals,animals,animals,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_sports_balls_landscape,sports_balls,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\images (24).jfif,1,same_household_objects,household_objects,household_objects,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (34).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,1,same_food,food,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (33).jfif,D:\computerevisionincholl\lap3\data\images\images (35).jfif,1,same_food,food,food,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_food_landscape,food,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,1,same_landscape,landscape,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (15).jfif,D:\computerevisionincholl\lap3\data\images\images (19).jfif,1,same_animals,animals,animals,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images (32).jfif,0,diff_sports_balls_food,sports_balls,food,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (6).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,0,diff_sports_balls_landscape,sports_balls,landscape,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (6).jfif,1,same_sports_balls,sports_balls,sports_balls,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (26).jfif,1,same_household_objects,household_objects,household_objects,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (5).jfif,D:\computerevisionincholl\lap3\data\images\images (6).jfif,1,same_sports_balls,sports_balls,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,1,same_sports_balls,sports_balls,sports_balls,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (37).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,0,diff_food_sports_balls,food,sports_balls,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (29).jfif,0,diff_animals_household_objects,animals,household_objects,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,1,same_sports_balls,sports_balls,sports_balls,8,0.125,0.875
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,0,diff_animals_landscape,animals,landscape,44,0.6875,0.3125
+D:\computerevisionincholl\lap3\data\images\images (8).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,1,same_sports_balls,sports_balls,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\images (19).jfif,1,same_animals,animals,animals,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (31).jfif,0,diff_household_objects_food,household_objects,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_animals_landscape,animals,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (33).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,0,diff_food_sports_balls,food,sports_balls,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,0,diff_animals_sports_balls,animals,sports_balls,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,1,same_sports_balls,sports_balls,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,1,same_sports_balls,sports_balls,sports_balls,14,0.21875,0.78125
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_animals_landscape,animals,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\images (18).jfif,1,same_animals,animals,animals,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,0,diff_animals_household_objects,animals,household_objects,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,0,diff_animals_sports_balls,animals,sports_balls,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (29).jfif,1,same_household_objects,household_objects,household_objects,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (24).jfif,1,same_household_objects,household_objects,household_objects,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (23).jfif,0,diff_animals_household_objects,animals,household_objects,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,1,same_landscape,landscape,landscape,12,0.1875,0.8125
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,0,diff_animals_landscape,animals,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (15).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,0,diff_animals_sports_balls,animals,sports_balls,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (20).jfif,0,diff_animals_household_objects,animals,household_objects,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (26).jfif,D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,0,diff_household_objects_landscape,household_objects,landscape,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (39).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_food_landscape,food,landscape,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,0,diff_animals_food,animals,food,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (36).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,0,diff_food_sports_balls,food,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (25).jfif,D:\computerevisionincholl\lap3\data\images\images (26).jfif,1,same_household_objects,household_objects,household_objects,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (34).jfif,0,diff_household_objects_food,household_objects,food,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\images (35).jfif,0,diff_household_objects_food,household_objects,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (25).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,0,diff_household_objects_food,household_objects,food,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (33).jfif,0,diff_household_objects_food,household_objects,food,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (36).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_food_landscape,food,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,0,diff_household_objects_food,household_objects,food,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\images (19).jfif,1,same_animals,animals,animals,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,1,same_landscape,landscape,landscape,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (26).jfif,D:\computerevisionincholl\lap3\data\images\images (29).jfif,1,same_household_objects,household_objects,household_objects,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,0,diff_sports_balls_landscape,sports_balls,landscape,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,1,same_food,food,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,1,same_landscape,landscape,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,1,same_landscape,landscape,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (13).jfif,1,same_animals,animals,animals,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,0,diff_food_landscape,food,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\images (34).jfif,1,same_food,food,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,1,same_landscape,landscape,landscape,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (19).jfif,1,same_animals,animals,animals,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,0,diff_animals_household_objects,animals,household_objects,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (25).jfif,D:\computerevisionincholl\lap3\data\images\images (31).jfif,0,diff_household_objects_food,household_objects,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,1,same_landscape,landscape,landscape,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\images (22).jfif,1,same_household_objects,household_objects,household_objects,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\images (23).jfif,0,diff_sports_balls_household_objects,sports_balls,household_objects,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,0,diff_household_objects_landscape,household_objects,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (29).jfif,D:\computerevisionincholl\lap3\data\images\images (30).jfif,0,diff_household_objects_food,household_objects,food,44,0.6875,0.3125
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,0,diff_animals_food,animals,food,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,1,same_landscape,landscape,landscape,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,1,same_landscape,landscape,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,1,same_landscape,landscape,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,0,diff_food_sports_balls,food,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\images (31).jfif,0,diff_household_objects_food,household_objects,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,1,same_sports_balls,sports_balls,sports_balls,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,1,same_landscape,landscape,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,1,same_household_objects,household_objects,household_objects,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_animals_landscape,animals,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (27).jfif,D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,0,diff_household_objects_landscape,household_objects,landscape,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,0,diff_landscape_sports_balls,landscape,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,0,diff_food_landscape,food,landscape,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (7).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (21).jfif,1,same_household_objects,household_objects,household_objects,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,1,same_landscape,landscape,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (34).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_food_landscape,food,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,1,same_sports_balls,sports_balls,sports_balls,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (38).jfif,D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,0,diff_food_landscape,food,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,0,diff_household_objects_landscape,household_objects,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\images (34).jfif,1,same_food,food,food,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (34).jfif,1,same_food,food,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (34).jfif,D:\computerevisionincholl\lap3\data\images\images (35).jfif,1,same_food,food,food,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (35).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,1,same_food,food,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,16,0.25,0.75
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,0,diff_animals_landscape,animals,landscape,46,0.71875,0.28125
+D:\computerevisionincholl\lap3\data\images\images (15).jfif,D:\computerevisionincholl\lap3\data\images\images (18).jfif,1,same_animals,animals,animals,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (18).jfif,1,same_animals,animals,animals,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (4).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,1,same_sports_balls,sports_balls,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\images (31).jfif,0,diff_animals_food,animals,food,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,1,same_food,food,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_animals_landscape,animals,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images.jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,0,diff_sports_balls_landscape,sports_balls,landscape,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,1,same_landscape,landscape,landscape,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (35).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,0,diff_food_sports_balls,food,sports_balls,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,1,same_landscape,landscape,landscape,16,0.25,0.75
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,1,same_landscape,landscape,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,1,same_landscape,landscape,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (19).jfif,1,same_animals,animals,animals,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (27).jfif,D:\computerevisionincholl\lap3\data\images\images (29).jfif,1,same_household_objects,household_objects,household_objects,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,1,same_food,food,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (31).jfif,1,same_food,food,food,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (3).jfif,1,same_sports_balls,sports_balls,sports_balls,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (16).jfif,1,same_animals,animals,animals,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,0,diff_food_sports_balls,food,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (14).jfif,1,same_animals,animals,animals,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_sports_balls_landscape,sports_balls,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\images (26).jfif,1,same_household_objects,household_objects,household_objects,44,0.6875,0.3125
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_food_landscape,food,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (15).jfif,1,same_animals,animals,animals,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (25).jfif,D:\computerevisionincholl\lap3\data\images\images (29).jfif,1,same_household_objects,household_objects,household_objects,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (26).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,0,diff_household_objects_food,household_objects,food,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_sports_balls_landscape,sports_balls,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (6).jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (26).jfif,D:\computerevisionincholl\lap3\data\images\images (3).jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (16).jfif,1,same_animals,animals,animals,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (27).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_household_objects_landscape,household_objects,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (13).jfif,1,same_animals,animals,animals,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,1,same_sports_balls,sports_balls,sports_balls,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (26).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,1,same_household_objects,household_objects,household_objects,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,1,same_household_objects,household_objects,household_objects,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (35).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,1,same_food,food,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,1,same_landscape,landscape,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (35).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,1,same_food,food,food,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (12).jfif,1,same_animals,animals,animals,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (25).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,0,diff_household_objects_landscape,household_objects,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (37).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,0,diff_food_sports_balls,food,sports_balls,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (27).jfif,D:\computerevisionincholl\lap3\data\images\images (30).jfif,0,diff_household_objects_food,household_objects,food,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images.jfif,D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,0,diff_sports_balls_landscape,sports_balls,landscape,16,0.25,0.75
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,0,diff_animals_landscape,animals,landscape,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\images (29).jfif,0,diff_sports_balls_household_objects,sports_balls,household_objects,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,50,0.78125,0.21875
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\images (29).jfif,1,same_household_objects,household_objects,household_objects,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (3).jfif,0,diff_animals_sports_balls,animals,sports_balls,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,1,same_landscape,landscape,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,0,diff_food_landscape,food,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,1,same_landscape,landscape,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (26).jfif,1,same_household_objects,household_objects,household_objects,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\images (2).jfif,0,diff_animals_sports_balls,animals,sports_balls,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,0,diff_animals_sports_balls,animals,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (6).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_sports_balls_landscape,sports_balls,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (33).jfif,0,diff_animals_food,animals,food,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,0,diff_animals_household_objects,animals,household_objects,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,0,diff_animals_sports_balls,animals,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (26).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_household_objects_landscape,household_objects,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_household_objects_landscape,household_objects,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (23).jfif,0,diff_animals_household_objects,animals,household_objects,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (22).jfif,1,same_household_objects,household_objects,household_objects,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (34).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,1,same_food,food,food,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,0,diff_animals_sports_balls,animals,sports_balls,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,0,diff_animals_food,animals,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,0,diff_animals_sports_balls,animals,sports_balls,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,0,diff_animals_sports_balls,animals,sports_balls,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (35).jfif,0,diff_animals_food,animals,food,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,1,same_landscape,landscape,landscape,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_sports_balls_landscape,sports_balls,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\images (33).jfif,1,same_food,food,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\images (29).jfif,1,same_household_objects,household_objects,household_objects,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,1,same_landscape,landscape,landscape,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,0,diff_animals_landscape,animals,landscape,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,1,same_landscape,landscape,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,1,same_household_objects,household_objects,household_objects,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\images (23).jfif,1,same_household_objects,household_objects,household_objects,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (35).jfif,0,diff_household_objects_food,household_objects,food,46,0.71875,0.28125
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,1,same_landscape,landscape,landscape,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,0,diff_landscape_sports_balls,landscape,sports_balls,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,0,diff_animals_sports_balls,animals,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (24).jfif,1,same_household_objects,household_objects,household_objects,46,0.71875,0.28125
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (20).jfif,0,diff_animals_household_objects,animals,household_objects,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,0,diff_animals_food,animals,food,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (19).jfif,1,same_animals,animals,animals,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,0,diff_animals_landscape,animals,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\images (28).jfif,0,diff_animals_sports_balls,animals,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,1,same_household_objects,household_objects,household_objects,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (15).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,0,diff_animals_household_objects,animals,household_objects,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (4).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (21).jfif,0,diff_animals_household_objects,animals,household_objects,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images.jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,0,diff_food_landscape,food,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (15).jfif,1,same_animals,animals,animals,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (27).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (36).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,1,same_food,food,food,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\images (35).jfif,1,same_food,food,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\images (3).jfif,1,same_sports_balls,sports_balls,sports_balls,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,1,same_sports_balls,sports_balls,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,1,same_sports_balls,sports_balls,sports_balls,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,1,same_food,food,food,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (25).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,1,same_household_objects,household_objects,household_objects,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (6).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_sports_balls_landscape,sports_balls,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (24).jfif,0,diff_animals_household_objects,animals,household_objects,46,0.71875,0.28125
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,1,same_landscape,landscape,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (19).jfif,1,same_animals,animals,animals,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (6).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,1,same_sports_balls,sports_balls,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,0,diff_animals_household_objects,animals,household_objects,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (26).jfif,0,diff_animals_household_objects,animals,household_objects,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (34).jfif,0,diff_animals_food,animals,food,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (34).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,1,same_food,food,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (4).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,1,same_sports_balls,sports_balls,sports_balls,10,0.15625,0.84375
+D:\computerevisionincholl\lap3\data\images\images (25).jfif,D:\computerevisionincholl\lap3\data\images\images (33).jfif,0,diff_household_objects_food,household_objects,food,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,1,same_landscape,landscape,landscape,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (38).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,0,diff_food_landscape,food,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,0,diff_animals_household_objects,animals,household_objects,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_food_landscape,food,landscape,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,1,same_sports_balls,sports_balls,sports_balls,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,0,diff_animals_landscape,animals,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_animals_landscape,animals,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (19).jfif,1,same_animals,animals,animals,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,1,same_landscape,landscape,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (37).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,0,diff_food_landscape,food,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,1,same_landscape,landscape,landscape,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (33).jfif,D:\computerevisionincholl\lap3\data\images\images (34).jfif,1,same_food,food,food,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (17).jfif,1,same_animals,animals,animals,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,0,diff_food_landscape,food,landscape,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,1,same_landscape,landscape,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (8).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,1,same_sports_balls,sports_balls,sports_balls,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (5).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,1,same_sports_balls,sports_balls,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images (6).jfif,1,same_sports_balls,sports_balls,sports_balls,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,0,diff_animals_household_objects,animals,household_objects,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (27).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,0,diff_household_objects_landscape,household_objects,landscape,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,1,same_landscape,landscape,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,0,diff_household_objects_food,household_objects,food,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,1,same_sports_balls,sports_balls,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (33).jfif,0,diff_animals_food,animals,food,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,1,same_landscape,landscape,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (26).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,16,0.25,0.75
+D:\computerevisionincholl\lap3\data\images\images (35).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,0,diff_food_landscape,food,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,1,same_food,food,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (30).jfif,0,diff_household_objects_food,household_objects,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (26).jfif,1,same_household_objects,household_objects,household_objects,44,0.6875,0.3125
+D:\computerevisionincholl\lap3\data\images\images (8).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,14,0.21875,0.78125
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,1,same_household_objects,household_objects,household_objects,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (25).jfif,1,same_household_objects,household_objects,household_objects,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images (33).jfif,0,diff_sports_balls_food,sports_balls,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,1,same_sports_balls,sports_balls,sports_balls,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (28).jfif,0,diff_animals_sports_balls,animals,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,0,diff_animals_sports_balls,animals,sports_balls,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (9).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (23).jfif,0,diff_animals_household_objects,animals,household_objects,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,1,same_sports_balls,sports_balls,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\images (32).jfif,1,same_food,food,food,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (4).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,1,same_sports_balls,sports_balls,sports_balls,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,0,diff_animals_food,animals,food,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,0,diff_animals_food,animals,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209295.webp,1,same_landscape,landscape,landscape,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,0,diff_food_sports_balls,food,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,0,diff_sports_balls_food,sports_balls,food,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (6).jfif,0,diff_food_sports_balls,food,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (27).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,0,diff_household_objects_landscape,household_objects,landscape,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,1,same_landscape,landscape,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,1,same_landscape,landscape,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,1,same_landscape,landscape,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (8).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_sports_balls_landscape,sports_balls,landscape,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (21).jfif,0,diff_animals_household_objects,animals,household_objects,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (25).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (4).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,0,diff_sports_balls_landscape,sports_balls,landscape,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\images (31).jfif,0,diff_animals_food,animals,food,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,0,diff_landscape_sports_balls,landscape,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (21).jfif,0,diff_animals_household_objects,animals,household_objects,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (4).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,0,diff_sports_balls_landscape,sports_balls,landscape,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,1,same_landscape,landscape,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,1,same_food,food,food,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (4).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,1,same_sports_balls,sports_balls,sports_balls,16,0.25,0.75
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209255.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,1,same_landscape,landscape,landscape,10,0.15625,0.84375
+D:\computerevisionincholl\lap3\data\images\images (37).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,1,same_food,food,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (34).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,0,diff_food_sports_balls,food,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (26).jfif,D:\computerevisionincholl\lap3\data\images\images (35).jfif,0,diff_household_objects_food,household_objects,food,44,0.6875,0.3125
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (17).jfif,1,same_animals,animals,animals,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (6).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,1,same_sports_balls,sports_balls,sports_balls,16,0.25,0.75
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,0,diff_household_objects_landscape,household_objects,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (28).jfif,1,same_sports_balls,sports_balls,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (31).jfif,0,diff_sports_balls_food,sports_balls,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images.jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,0,diff_sports_balls_landscape,sports_balls,landscape,16,0.25,0.75
+D:\computerevisionincholl\lap3\data\images\images (5).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,1,same_sports_balls,sports_balls,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (11).jfif,D:\computerevisionincholl\lap3\data\images\images (17).jfif,1,same_animals,animals,animals,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,1,same_landscape,landscape,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (3).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,1,same_sports_balls,sports_balls,sports_balls,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,0,diff_animals_sports_balls,animals,sports_balls,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_animals_landscape,animals,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\images (15).jfif,1,same_animals,animals,animals,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,0,diff_household_objects_food,household_objects,food,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (26).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,0,diff_household_objects_landscape,household_objects,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (6).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,1,same_sports_balls,sports_balls,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (38).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,0,diff_food_sports_balls,food,sports_balls,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,0,diff_food_sports_balls,food,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (29).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,0,diff_household_objects_food,household_objects,food,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,1,same_sports_balls,sports_balls,sports_balls,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\na-hang-terraced-fields-2024-450w-2483343249.webp,0,diff_household_objects_landscape,household_objects,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (18).jfif,1,same_animals,animals,animals,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_sports_balls_landscape,sports_balls,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (21).jfif,0,diff_animals_household_objects,animals,household_objects,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\images (35).jfif,1,same_food,food,food,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\images (28).jfif,0,diff_animals_sports_balls,animals,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_food_landscape,food,landscape,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\images (26).jfif,1,same_household_objects,household_objects,household_objects,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\images (34).jfif,0,diff_animals_food,animals,food,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (39).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,0,diff_food_sports_balls,food,sports_balls,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209277.webp,0,diff_animals_landscape,animals,landscape,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,0,diff_household_objects_sports_balls,household_objects,sports_balls,48,0.75,0.25
+D:\computerevisionincholl\lap3\data\images\images (6).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,1,same_sports_balls,sports_balls,sports_balls,16,0.25,0.75
+D:\computerevisionincholl\lap3\data\images\images (19).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,0,diff_animals_sports_balls,animals,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (5).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (33).jfif,D:\computerevisionincholl\lap3\data\images\images (37).jfif,1,same_food,food,food,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (37).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,1,same_food,food,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,0,diff_food_landscape,food,landscape,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (36).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,1,same_food,food,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (32).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,1,same_food,food,food,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (7).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,1,same_sports_balls,sports_balls,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (5).jfif,D:\computerevisionincholl\lap3\data\images\images (9).jfif,1,same_sports_balls,sports_balls,sports_balls,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (35).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209305.webp,0,diff_food_landscape,food,landscape,18,0.28125,0.71875
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209299.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,1,same_landscape,landscape,landscape,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (23).jfif,D:\computerevisionincholl\lap3\data\images\images (31).jfif,0,diff_household_objects_food,household_objects,food,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (28).jfif,D:\computerevisionincholl\lap3\data\images\images (3).jfif,1,same_sports_balls,sports_balls,sports_balls,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,0,diff_animals_sports_balls,animals,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (31).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,1,same_food,food,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images.jfif,0,diff_animals_sports_balls,animals,sports_balls,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (7).jfif,0,diff_animals_sports_balls,animals,sports_balls,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (38).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,1,same_food,food,food,20,0.3125,0.6875
+D:\computerevisionincholl\lap3\data\images\images (1).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,0,diff_sports_balls_food,sports_balls,food,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\images (29).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209313.webp,0,diff_household_objects_landscape,household_objects,landscape,22,0.34375,0.65625
+D:\computerevisionincholl\lap3\data\images\images (36).jfif,D:\computerevisionincholl\lap3\data\images\images (5).jfif,0,diff_food_sports_balls,food,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (13).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_animals_landscape,animals,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (29).jfif,D:\computerevisionincholl\lap3\data\images\images (36).jfif,0,diff_household_objects_food,household_objects,food,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (36).jfif,D:\computerevisionincholl\lap3\data\images\images (4).jfif,0,diff_food_sports_balls,food,sports_balls,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (33).jfif,1,same_food,food,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (22).jfif,D:\computerevisionincholl\lap3\data\images\images (27).jfif,1,same_household_objects,household_objects,household_objects,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\images (30).jfif,D:\computerevisionincholl\lap3\data\images\images (35).jfif,1,same_food,food,food,36,0.5625,0.4375
+D:\computerevisionincholl\lap3\data\images\images (20).jfif,D:\computerevisionincholl\lap3\data\images\images (8).jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,42,0.65625,0.34375
+D:\computerevisionincholl\lap3\data\images\images (14).jfif,D:\computerevisionincholl\lap3\data\images\images (18).jfif,1,same_animals,animals,animals,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209205.webp,0,diff_animals_landscape,animals,landscape,38,0.59375,0.40625
+D:\computerevisionincholl\lap3\data\images\images (12).jfif,D:\computerevisionincholl\lap3\data\images\images (17).jfif,1,same_animals,animals,animals,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (29).jfif,D:\computerevisionincholl\lap3\data\images\images (35).jfif,0,diff_household_objects_food,household_objects,food,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (24).jfif,D:\computerevisionincholl\lap3\data\images\images (28).jfif,0,diff_household_objects_sports_balls,household_objects,sports_balls,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-450w-2518209311.webp,1,same_landscape,landscape,landscape,40,0.625,0.375
+D:\computerevisionincholl\lap3\data\images\images (21).jfif,D:\computerevisionincholl\lap3\data\images\images (24).jfif,1,same_household_objects,household_objects,household_objects,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (15).jfif,D:\computerevisionincholl\lap3\data\images\phong-canh-viet-nam-ha-250nw-2518209231.webp,0,diff_animals_landscape,animals,landscape,32,0.5,0.5
+D:\computerevisionincholl\lap3\data\images\images (2).jfif,D:\computerevisionincholl\lap3\data\images\source_bruno_10.jpg,1,same_sports_balls,sports_balls,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (36).jfif,D:\computerevisionincholl\lap3\data\images\images (39).jfif,1,same_food,food,food,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (10).jfif,D:\computerevisionincholl\lap3\data\images\images (16).jfif,1,same_animals,animals,animals,34,0.53125,0.46875
+D:\computerevisionincholl\lap3\data\images\images (16).jfif,D:\computerevisionincholl\lap3\data\images\images (18).jfif,1,same_animals,animals,animals,28,0.4375,0.5625
+D:\computerevisionincholl\lap3\data\images\images (17).jfif,D:\computerevisionincholl\lap3\data\images\images (38).jfif,0,diff_animals_food,animals,food,30,0.46875,0.53125
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\images (32).jfif,0,diff_animals_food,animals,food,24,0.375,0.625
+D:\computerevisionincholl\lap3\data\images\images (18).jfif,D:\computerevisionincholl\lap3\data\images\images (2).jfif,0,diff_animals_sports_balls,animals,sports_balls,26,0.40625,0.59375
+D:\computerevisionincholl\lap3\data\images\images (15).jfif,D:\computerevisionincholl\lap3\data\images\images (17).jfif,1,same_animals,animals,animals,30,0.46875,0.53125

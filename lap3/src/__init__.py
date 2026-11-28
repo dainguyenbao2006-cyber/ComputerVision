@@ -1,0 +1,1 @@
+"""Wavelet Image Similarity Package."""
